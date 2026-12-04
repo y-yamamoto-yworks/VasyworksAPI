@@ -670,29 +670,51 @@ Copyright (C) 2026 Yasuhiro Yamamoto
 As a special exception to Section 13 of the GNU Affero General Public License
 version 3, the copyright holders of this work grant permission to convey or
 run this Program without the obligation to provide the Corresponding Source
-under Section 13, solely under the following condition:
+under Section 13, strictly subject to the following terms and conditions:
 
-- The operator of this Program runs and hosts it for the purpose of their own
-  operations, publication, or providing information/services to their end
-  users, provided that they do not offer this Program itself (or substantially
-  identical hosting, SaaS, PaaS, or managed execution services) as a service
-  to third parties.
+1. Permitted Direct Exception for End Users:
+   An end user (including property management companies, independent property owners,
+   individuals, or organizations) may run, host, or modify this Program without the
+   obligation to provide Corresponding Source under Section 13, provided that the
+   end user directly performs such operations and modifications solely for their own
+   business, personal operations, website, or for providing services to their own end users,
+   without delegating such modifications to a third-party contractor.
 
-Any other use, including the hosting or offering of the Program itself as a
-managed platform/service to third parties, remains subject to all terms and
-conditions of GNU AGPLv3.
+2. Exclusions from Exception (Full AGPLv3 Application):
+   This special exception DOES NOT apply, and all terms and conditions of GNU AGPLv3
+   (including the source code disclosure obligations under Section 13) shall fully apply,
+   under any of the following circumstances unless a separate commercial license is obtained
+   from the copyright holder:
+
+   (a) Any third party (including system development companies, contractors, SIers, or
+       freelancers) modifies, builds, customizes, or operates this Program under contract,
+       consignment, or work-for-hire from an end user; or
+   (b) Any party offers, resells, or provides this Program itself (or substantially identical
+       hosting, SaaS, PaaS, or managed execution services) as a service to third parties.
+
+Any use falling under the exclusions above remains strictly subject to all terms and conditions
+of GNU AGPLv3, requiring public disclosure of modified source code or an explicit, separate
+commercial license agreement with the copyright holder.
 
 【日本語参考訳（法的効力は上記英文を優先）】
+
 GNU Affero General Public License version 3 第13条に対する特別例外として、
 本著作物の著作権者は、以下の条件を満たす場合に限り、第13条に基づく
 対応ソースコードの提供義務を負うことなく、本プログラムを実行または伝達することを許可します。
 
-- 本プログラムの運用者が、自己の業務・活動、情報発信、または自己のエンドユーザーに
-  対する情報・サービス提供の目的で本プログラムを運用・ホスティングする場合。
-  ただし、本プログラム自体（または実質的に同等なホスティング、SaaS、PaaS、マネージド
-  サービス）を第三者向けのサービスとして提供・再販する行為は対象外とします。
+1. エンドユーザー自身による利用および直接改変（例外適用）
+   不動産管理業者、自主管理オーナー等のエンドユーザー（個人・法人・団体を問わない）が、
+   自己の業務・活動、自己のWebサイト運用、または自身の顧客・利用者に対する情報・サービス提供の目的に限り
+   、外部への受託によらず自ら直接本プログラムの運用・改変を行う場合、
+   第13条に基づくソースコードの公開義務を免除します。
 
-第三者へのマネージドサービスやプラットフォームとしての提供など、それ以外の利用については
-AGPLv3の全条項が適用されます。
+2. 受託事業者・SIer等による業務委託改変およびSaaS提供の適用除外（免除の非適用）
+   以下のいずれかに該当する場合は本例外条項の対象外（適用除外）とし、
+   AGPLv3の全条項（第13条に基づく改変ソースコードの公開義務を含む）が適用されます。
+   公開義務を免れるには、著作権者から個別の商用ライセンスを取得しなければなりません。
+
+   (a) システム開発会社、受託事業者、SIer、フリーランス等の第三者が、エンドユーザーからの
+   委託（請負、業務委託、構築代行、機能追加、保守等）を受けて本プログラムの改変・構築・運用を行う場合。
+   (b) 本プログラム自体（または実質的に同等なホスティング、SaaS、PaaS、マネージドサービス）を
+   第三者向けのサービスとして提供・再販する場合。
 ==============================================================================
-
