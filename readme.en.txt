@@ -12,10 +12,16 @@ VasyworksAPI is a RESTful API project for publishing Vasyworks' vacancy informat
 3. About the License
 The source code of this software is copyrighted by Yasuhiro Yamamoto and can be used under the license conditions of AGPLv3 with Additional Permission (Section 7).
 
-* Self Operations & Information Delivery (Exemption Applied):
-  If you host and operate this system for your own operations/activities or to deliver information/services to your end-users, you are not required to disclose your source code under Section 13 of AGPLv3.
-* Hosting / Managed Services (AGPLv3 Applies):
-  Providing this program itself as a managed service, SaaS, or hosted platform to third parties remains strictly subject to the full copyleft obligations of AGPLv3.
+* Direct Operation & Modification by End-Users (Exemption Applied):
+  If end-users—such as property management companies or self-managing landlords (whether individuals, corporations, or organizations)—directly operate and modify this program themselves without outsourcing to third parties, solely for their own business/activities, operating their own websites, or providing information/services to their own customers or users, they are exempt from the source code disclosure obligations under Section 13 of AGPLv3. Please feel free to use it with peace of mind.
+
+* Outsourced Modification & Operation by Contractors / SIers (AGPLv3 Applies):
+  If a third party—such as a system development company, contractor, system integrator (SIer), or freelancer—modifies, builds, or operates this program under a commission or contract from an end-user (including contract development, outsourcing, deployment, feature additions, maintenance, etc.), this exemption does not apply, and the full source code disclosure obligations of AGPLv3 strictly apply.
+
+* Managed Services / SaaS Offerings of This Program (AGPLv3 Applies):
+  Providing or reselling this program itself (or a substantially equivalent hosting, SaaS, PaaS, or managed service) as a service to third parties is excluded from this exemption and remains strictly subject to the full source code disclosure obligations of AGPLv3.
+
+Note: To be exempt from source code disclosure obligations in the cases above where AGPLv3 applies, you must obtain a separate commercial license from the copyright holder.
 
 For the exact terms and legal text, please refer to the LICENSE file.
 
