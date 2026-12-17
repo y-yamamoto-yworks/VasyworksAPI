@@ -1,39 +1,45 @@
-1.About Vasywoks
-Vasyworks is a series title of systems for registering and publishing vacancy information in the rental management industry. It is mainly intended for use by japanese rental management companies (corporations and individuals) to disclose vacancy information of managed properties to rental agencies in Japan.
+1. About Vasyworks
+Vasyworks is the collective name for a suite of systems used in the rental property management industry to register and publish vacancy information. It is primarily intended for rental property managers (both corporate and individual) to publish vacancy information for their managed properties to rental brokerage agencies.
 
-Vasyworks includes VasyworksDB (database construction project), VasyworksMGR (vacancy information data management project), VasyworksLIST (vacancy information list project), VasyworksAPI (vacancy information API project) (Vacancy Information API Project), and VasyworksSEARCH (Vacancy Information Search Project).
+Vasyworks consists of multiple projects, including VasyworksDB (database setup project), VasyworksMGR (vacancy data management project), VasyworksLIST (vacancy listing project), VasyworksAPI (vacancy API project), and VasyworksSEARCH (vacancy search project).
 
-For an explanation of Vasyworks, please refer to the site at the following URL.
+For a general overview of Vasyworks, please refer to the following website:
+
+--
+Vasyworks: Free Open-Source Rental Vacancy Information System [For Rental Property Managers]
 https://vasyworks.yworks.net
+--
 
-2. About VasyworksAPI (Vacancy Information API Project)
-VasyworksAPI is a RESTful API project for publishing Vasyworks' vacancy information to your own website, etc. It uses the database built with VasyworksDB and the vacancy information data registered with VasyworksMGR. When you use VasyworksAPI, you need the API key of the company information registered in VasyworksMGR.
+A Docker test environment is also available for testing its operation:
+https://github.com/y-yamamoto-yworks/Vasyworks-Docker
 
-3. About the License
-The source code of this software is copyrighted by Yasuhiro Yamamoto and can be used under the license conditions of AGPLv3 with Additional Permission (Section 7).
+2. About VasyworksAPI (Vacancy API Project)
+VasyworksAPI is a RESTful API project for publishing Vasyworks vacancy information to your own website or other platforms. It uses the database built with VasyworksDB and the vacancy data registered in VasyworksMGR. Using VasyworksAPI requires an API key from the company information registered in VasyworksMGR.
 
-* Direct Operation & Modification by End-Users (Exemption Applied):
-  If end-users—such as property management companies or self-managing landlords (whether individuals, corporations, or organizations)—directly operate and modify this program themselves without outsourcing to third parties, solely for their own business/activities, operating their own websites, or providing information/services to their own customers or users, they are exempt from the source code disclosure obligations under Section 13 of AGPLv3. Please feel free to use it with peace of mind.
+3. License for VasyworksAPI
+The source code of this software is copyrighted by Yasuhiro Yamamoto and is available under the terms of the AGPLv3 (with an additional exception clause).
 
-* Outsourced Modification & Operation by Contractors / SIers (AGPLv3 Applies):
-  If a third party—such as a system development company, contractor, system integrator (SIer), or freelancer—modifies, builds, or operates this program under a commission or contract from an end-user (including contract development, outsourcing, deployment, feature additions, maintenance, etc.), this exemption does not apply, and the full source code disclosure obligations of AGPLv3 strictly apply.
+- Operation and direct modification by end users (no source code disclosure required):
+  End users such as real estate management companies and self-managing property owners (whether individuals, corporations, or organizations) are exempt from the source code disclosure obligation under Section 13 of the AGPLv3 when they directly operate or modify this program themselves—without outsourcing to external parties—for their own business or activities, operating their own websites, or providing information or services to their own customers or users. You can use it with peace of mind.
 
-* Managed Services / SaaS Offerings of This Program (AGPLv3 Applies):
-  Providing or reselling this program itself (or a substantially equivalent hosting, SaaS, PaaS, or managed service) as a service to third parties is excluded from this exemption and remains strictly subject to the full source code disclosure obligations of AGPLv3.
+- Modification and operation by contractors, system integrators, etc. under outsourcing agreements (source code disclosure required):
+  When third parties—such as software development companies, contractors, system integrators (SIs), or freelancers—modify, build, or operate this program under contract or outsourcing from an end user (including contract work, outsourced services, setup assistance, feature additions, maintenance, etc.), the exception clause does not apply, and the source code disclosure obligation applies as stipulated by the AGPLv3.
 
-Note: To be exempt from source code disclosure obligations in the cases above where AGPLv3 applies, you must obtain a separate commercial license from the copyright holder.
+- Providing this program itself as a managed service or SaaS (source code disclosure required):
+  When providing or reselling this program itself (or substantially equivalent hosting, SaaS, PaaS, or managed services) as a service to third parties, the exception clause does not apply, and the source code disclosure obligation applies as stipulated by the AGPLv3.
 
-For the exact terms and legal text, please refer to the LICENSE file.
+* Note: In the cases above where the disclosure obligation applies, you must obtain a separate commercial license from the copyright holder to be exempt from the obligation to disclose the source code.
 
-About the operating environment
-The development environment is as follows
-OS: Ubuntu 24.04
-Nginx 1.24.0
-PostgreSQL 16
-Python3.12
-Django 5.2
+Please refer to the LICENSE file for details and official terms.
 
-5. about installation
-Please refer to the following URL.
+4. Operating Environment
+The development environment is as follows:
+- OS: Ubuntu 24.04
+- Nginx 1.24.0
+- PostgreSQL 16
+- Python 3.12
+- Django 5.2
+
+5. Installation
+Please refer to the following URL:
 https://vasyworks.yworks.net/index.php/install/
-
